@@ -146,18 +146,18 @@ private _hasEF = "ef" in A3A_enabledDLC;
 //       Loadouts       //
 //////////////////////////
 private _loadoutData = call _fnc_createLoadoutData;
-_loadoutData set ["rifles", ["arifle_Katiba_F"]];
-_loadoutData set ["carbines", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"]]];
-_loadoutData set ["grenadeLaunchers", []];
+_loadoutData set ["rifles", ["arifle_Katiba_F","Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_loadoutData set ["carbines", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_loadoutData set ["grenadeLaunchers", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"],[""],""]];
 _loadoutData set ["designatedGrenadeLaunchers", []];
-_loadoutData set ["SMGs", []];
-_loadoutData set ["machineGuns", []];
-_loadoutData set ["marksmanRifles", []];
+_loadoutData set ["SMGs", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_loadoutData set ["machineGuns", ["Aegis_MMG_FNMAG_old_F", "", "", "", ["Aegis_200Rnd_762x51_MAG_Red_F"],[""],""]];
+_loadoutData set ["marksmanRifles", ["arifle_SLR_lxWS","","","optic_KHS_old", ["Aegis_20Rnd_762x51_slr_reload_tracer_yellow_lxWS"],[""],""]];
 _loadoutData set ["sniperRifles", []];
 
 _loadoutData set ["lightATLaunchers", ["launch_RPG7_F",["RPG7_F"]]];
 _loadoutData set ["lightHELaunchers", ["launch_RPG7_F",["PSRL1_FRAG_RF"]]];
-_loadoutData set ["ATLaunchers", []];
+_loadoutData set ["ATLaunchers", ["launch_rpg32_tan_lxWS",["RPG32_F"]]];
 _loadoutData set ["missileATLaunchers", ["launch_O_Vorona_brown_F",["Vorona_HEAT"]]];
 _loadoutData set ["AALaunchers", ["launch_O_Titan_F",["Titan_AA"]]];
 _loadoutData set ["sidearms", []];
@@ -277,7 +277,7 @@ _policeLoadoutData set ["uniforms", ["JAM_U_O_BDU_sfia_F","JAM_U_O_BDU_shortslee
 _policeLoadoutData set ["vests", ["V_TacVest_grn"]];
 _policeLoadoutData set ["helmets", ["H_Beret_brn"]];
 
-_policeLoadoutData set ["SMGs", ["JCA_smg_MP5_FL_black_F","","JCA_acc_flashlight_MP5_black","",[JCA_30Rnd_9x21_MP5_Mag]]];
+_policeLoadoutData set ["SMGs", ["JCA_smg_MP5_FL_black_F","","JCA_acc_flashlight_MP5_black","",["JCA_30Rnd_9x21_MP5_Mag"],[""],""]];
 _policeLoadoutData set ["sidearms", ["hgun_Rook40_F"]];
 
 ////////////////////////////////
@@ -290,12 +290,12 @@ _militiaLoadoutData set ["vests", ["V_ChestrigF_rgr"]];
 _militiaLoadoutData set ["backpacks", ["B_FieldPack_cbr"]];
 _militiaLoadoutData set ["helmets", ["lxWS_H_turban_01_sand","lxWS_H_turban_01_green","lxWS_H_turban_02_sand","lxWS_H_turban_02_green","lxWS_H_turban_03_sand","lxWS_H_turban_03_green","lxWS_H_turban_04_sand","lxWS_H_turban_04_green","lxWS_H_ssh40_green"]];
 
-_militiaLoadoutData set ["rifles", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"]]];
-_militiaLoadoutData set ["carbines", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"]]];
-_militiaLoadoutData set ["grenadeLaunchers", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"]]];
-_militiaLoadoutData set ["SMGs", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"]]];
-_militiaLoadoutData set ["machineGuns", ["Aegis_MMG_FNMAG_old_F", "", "", "", ["Aegis_200Rnd_762x51_MAG_Red_F"]]];
-_militiaLoadoutData set ["marksmanRifles", ["arifle_SLR_lxWS","","","optic_KHS_old", ["Aegis_20Rnd_762x51_slr_reload_tracer_yellow_lxWS"]]];
+_militiaLoadoutData set ["rifles", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_militiaLoadoutData set ["carbines", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_militiaLoadoutData set ["grenadeLaunchers", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_militiaLoadoutData set ["SMGs", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"],[""],""]];
+_militiaLoadoutData set ["machineGuns", ["Aegis_MMG_FNMAG_old_F", "", "", "", ["Aegis_200Rnd_762x51_MAG_Red_F"],[""],""]];
+_militiaLoadoutData set ["marksmanRifles", ["arifle_SLR_lxWS","","","optic_KHS_old", ["Aegis_20Rnd_762x51_slr_reload_tracer_yellow_lxWS"],[""],""]];
 _militiaLoadoutData set ["sidearms", ["hgun_Pistol_01_F"]];
 
 //////////////////////////
