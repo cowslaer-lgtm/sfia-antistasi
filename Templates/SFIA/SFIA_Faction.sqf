@@ -23,7 +23,7 @@ private _hasEF = "ef" in A3A_enabledDLC;
 ["name", "SFIA"] call _fnc_saveToTemplate;
 ["spawnMarkerName", format [localize "STR_supportcorridor", "CSAT"]] call _fnc_saveToTemplate;
 
-["flag", "Flag_CSAT_F"] call _fnc_saveToTemplate;
+["flag", "Flag_SFIA_lxWS"] call _fnc_saveToTemplate;
 ["flagTexture", QPATHTOFOLDER(Templates\Templates\WS\flags\CSAT_SFIA.paa)] call _fnc_saveToTemplate;
 ["flagMarkerType", "a3a_flag_csatandsfia_co"] call _fnc_saveToTemplate;
 
@@ -68,7 +68,7 @@ private _hasEF = "ef" in A3A_enabledDLC;
 //no need for vehicle variant currently
 
 ["vehiclesHelisLight", []] call _fnc_saveToTemplate;            // ideally fragile & unarmed helis seating 4+
-["vehiclesHelisTransport", []] call _fnc_saveToTemplate;        // bigger heli with more passengers. 
+["vehiclesHelisTransport", ["Aegis_O_SFIA_EC_01A_Military_RF"]] call _fnc_saveToTemplate;        // bigger heli with more passengers. 
 //Should be capable of dealing damage to ground targets without additional scripting
 
 // Should be capable of dealing damage to ground targets without additional scripting
@@ -87,13 +87,13 @@ private _hasEF = "ef" in A3A_enabledDLC;
 ["vehiclesMilitiaTrucks", []] call _fnc_saveToTemplate;         // same as "vehiclesTrucks" but for milita forces
 ["vehiclesMilitiaCars", []] call _fnc_saveToTemplate;           // same as "vehiclesLightUnarmed" but for milita forces
 
-["vehiclesMilitiaAPCs", []] call _fnc_saveToTemplate;              // Militia APCs will be used at roadblocks and attacks at first 4 war levels
+["vehiclesMilitiaAPCs", ["Addgis_O_SFIA_APC_Tracked_Type63_HMG","Addgis_O_SFIA_APC_Tracked_Type63_Unarmed","Aegis_O_SFIA_APC_Wheeled_04_export_F"]] call _fnc_saveToTemplate;              // Militia APCs will be used at roadblocks and attacks at first 4 war levels
 
-["vehiclesPolice", [B_ION_Pickup_rf]] call _fnc_saveToTemplate;                // cars used by police forces
+["vehiclesPolice", ["B_ION_Pickup_rf"]] call _fnc_saveToTemplate;                // cars used by police forces
 
-["staticMGs", []] call _fnc_saveToTemplate;                     // static machine guns
+["staticMGs", ["O_SFIA_HMG_02_high_lxWS"]] call _fnc_saveToTemplate;                     // static machine guns
 ["staticAT", []] call _fnc_saveToTemplate;                      // static anti-tank weapons 
-["staticAA", []] call _fnc_saveToTemplate;                      // static anti-aircraft weapons
+["staticAA", ["O_SFIA_ZU23_lxWS"]] call _fnc_saveToTemplate;                      // static anti-aircraft weapons
 ["staticMortars", []] call _fnc_saveToTemplate;                 // static mortars
 ["staticHowitzers", []] call _fnc_saveToTemplate;               // static howitzers
 
@@ -111,14 +111,13 @@ private _hasEF = "ef" in A3A_enabledDLC;
 ["minefieldAPERS", []] call _fnc_saveToTemplate;                // anti-personal mines
 
 //SLAT cages, camo nets, logs, doors etc
-["animations", [B_ION_Pickup_rf,["hide_bullbar",0,"hide_fuel_tank",1,"hide_snorkel",0,"hide_antenna",1,"hide_trunk_cover",1,"hide_trunk_door",0,"trunk_door_open",0,"hide_armor_window_armor_top",1,"window_armor_hatch_L_rot",1,"window_armor_hatch_R_rot",0,"door_F_L_open",0,"door_F_R_open",0,"door_R_L_open",0,"door_R_R_open",0,"hide_rack",1,"hide_rack_spotlights",1,"hide_frame",1,"hide_sidesteps",1]]
-    ["vehClass", ["animsourcefromgarage1", 0.3, "animsourcefromgarage2", 0.25, "animsourcefromgarage3", 0.3, "animsourcefromgarage4", 0.3]],
-    ["", []]
-] call _fnc_saveToTemplate;
+["animations", [
+    ["B_ION_Pickup_rf",["hide_bullbar",0,"hide_fuel_tank",1,"hide_snorkel",0,"hide_antenna",1,"hide_trunk_cover",1,"hide_trunk_door",0,"trunk_door_open",0,"hide_armor_window_armor_top",1,"window_armor_hatch_L_rot",1,"window_armor_hatch_R_rot",0,"door_F_L_open",0,"door_F_R_open",0,"door_R_L_open",0,"door_R_R_open",0,"hide_rack",1,"hide_rack_spotlights",1,"hide_frame",1,"hide_sidesteps",1]]
+]] call _fnc_saveToTemplate;
 
 //vehicle skins
 ["variants", [
-    ["B_ION_Pickup_rf", ["Argana_Royal",1", 1]]
+    ["B_ION_Pickup_rf", ["Argana_Royal",1, 1]]
 ]] call _fnc_saveToTemplate;
 
 /////////////////////
@@ -147,8 +146,8 @@ private _hasEF = "ef" in A3A_enabledDLC;
 //       Loadouts       //
 //////////////////////////
 private _loadoutData = call _fnc_createLoadoutData;
-_loadoutData set ["rifles", []];
-_loadoutData set ["carbines", []];
+_loadoutData set ["rifles", ["arifle_Katiba_F"]];
+_loadoutData set ["carbines", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"]]];
 _loadoutData set ["grenadeLaunchers", []];
 _loadoutData set ["designatedGrenadeLaunchers", []];
 _loadoutData set ["SMGs", []];
@@ -156,11 +155,11 @@ _loadoutData set ["machineGuns", []];
 _loadoutData set ["marksmanRifles", []];
 _loadoutData set ["sniperRifles", []];
 
-_loadoutData set ["lightATLaunchers", []];
-_loadoutData set ["lightHELaunchers", []];
+_loadoutData set ["lightATLaunchers", ["launch_RPG7_F",["RPG7_F"]]];
+_loadoutData set ["lightHELaunchers", ["launch_RPG7_F",["PSRL1_FRAG_RF"]]];
 _loadoutData set ["ATLaunchers", []];
-_loadoutData set ["missileATLaunchers", []];
-_loadoutData set ["AALaunchers", []];
+_loadoutData set ["missileATLaunchers", ["launch_O_Vorona_brown_F",["Vorona_HEAT"]]];
+_loadoutData set ["AALaunchers", ["launch_O_Titan_F",["Titan_AA"]]];
 _loadoutData set ["sidearms", []];
 
 _loadoutData set ["ATMines", []];
@@ -286,18 +285,18 @@ _policeLoadoutData set ["sidearms", ["hgun_Rook40_F"]];
 ////////////////////////////////
 
 private _militiaLoadoutData = _loadoutData call _fnc_copyLoadoutData;
-_militiaLoadoutData set ["uniforms", ["U_C_Driver_2"]];
-_militiaLoadoutData set ["vests", []];
-_militiaLoadoutData set ["backpacks", []];
-_militiaLoadoutData set ["helmets", []];
+_militiaLoadoutData set ["uniforms", ["JAM_U_O_BDU_sfia_F","JAM_U_O_BDU_shortsleeve_sfia_F","U_lxWS_SFIA_deserter" ,"U_SFIA_deserter_lxWS"]];
+_militiaLoadoutData set ["vests", ["V_ChestrigF_rgr"]];
+_militiaLoadoutData set ["backpacks", ["B_FieldPack_cbr"]];
+_militiaLoadoutData set ["helmets", ["lxWS_H_turban_01_sand","lxWS_H_turban_01_green","lxWS_H_turban_02_sand","lxWS_H_turban_02_green","lxWS_H_turban_03_sand","lxWS_H_turban_03_green","lxWS_H_turban_04_sand","lxWS_H_turban_04_green","lxWS_H_ssh40_green"]];
 
-_militiaLoadoutData set ["rifles", []];
-_militiaLoadoutData set ["carbines", []];
-_militiaLoadoutData set ["grenadeLaunchers", []];
-_militiaLoadoutData set ["SMGs", []];
-_militiaLoadoutData set ["machineGuns", []];
-_militiaLoadoutData set ["marksmanRifles", []];
-_militiaLoadoutData set ["sidearms", []];
+_militiaLoadoutData set ["rifles", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"]]];
+_militiaLoadoutData set ["carbines", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"]]];
+_militiaLoadoutData set ["grenadeLaunchers", ["Opf_arifle_SKS_F","","","", ["30Rnd_762x39_Mag_F"]]];
+_militiaLoadoutData set ["SMGs", ["arifle_Galat_lxWS","", "","", ["30Rnd_762x39_Mag_F"]]];
+_militiaLoadoutData set ["machineGuns", ["Aegis_MMG_FNMAG_old_F", "", "", "", ["Aegis_200Rnd_762x51_MAG_Red_F"]]];
+_militiaLoadoutData set ["marksmanRifles", ["arifle_SLR_lxWS","","","optic_KHS_old", ["Aegis_20Rnd_762x51_slr_reload_tracer_yellow_lxWS"]]];
+_militiaLoadoutData set ["sidearms", ["hgun_Pistol_01_F"]];
 
 //////////////////////////
 //    Misc Loadouts     //
